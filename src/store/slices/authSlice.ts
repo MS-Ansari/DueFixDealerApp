@@ -1,4 +1,5 @@
 import { createSlice, createAsyncThunk, PayloadAction } from '@reduxjs/toolkit';
+import { clearPinVerification } from './pinSlice';
 
 export interface DealerData {
     dealer_id: number;
@@ -79,6 +80,9 @@ const authSlice = createSlice({
             .addCase(loginDealer.rejected, (state, action) => {
                 state.loading = false;
                 state.error = action.payload as string;
+            })
+            .addCase(clearPinVerification, (state) => {
+                // Clear PIN verification when user logs out
             });
     },
 });

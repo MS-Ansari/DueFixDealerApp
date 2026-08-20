@@ -6,6 +6,7 @@ import { FLUSH, REHYDRATE, PAUSE, PERSIST, PURGE, REGISTER } from 'redux-persist
 import authReducer from './slices/authSlice';
 import usersReducer from './slices/usersSlice';
 import apiConfigReducer from './slices/apiConfigSlice';
+import pinReducer from './slices/pinSlice';
 
 const persistConfig = {
     key: 'root_v3',  // Bumped key to invalidate old cache and switch to live API
@@ -17,6 +18,7 @@ const rootReducer = combineReducers({
     auth: authReducer,
     users: usersReducer,
     apiConfig: apiConfigReducer,
+    pin: pinReducer,
 });
 
 const persistedReducer = persistReducer(persistConfig, rootReducer);

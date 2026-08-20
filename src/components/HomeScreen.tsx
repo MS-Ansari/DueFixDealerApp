@@ -96,9 +96,11 @@ const HomeScreen: React.FC = () => {
                 style={{ paddingTop: insets.top + 20 }}
             >
                 <View>
-                    <Text className="text-[22px] font-bold text-black">Pay Block</Text>
-                    <Text className="text-xs text-[#3a2f00]">Security at your fingertips</Text>
+                    <Text className="text-[54px] font-bold text-black">Due Fix</Text>
+                    <Text className="text-xs text-[#3a2f00]">Security at yours fingertips</Text>
                 </View>
+
+                
             </LinearGradient>
 
             <ScrollView className="px-5" style={{ marginTop: -30 }} showsVerticalScrollIndicator={false}>

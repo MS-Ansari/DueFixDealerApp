@@ -5,3 +5,5 @@ export { default as usersReducer, clearError as clearUsersError, clearSuccessMes
 export type { User, Key } from './usersSlice';
 
 export { default as apiConfigReducer, setBaseUrl, setTimeout, setHeader, removeHeader, resetConfig, updateConfig } from './apiConfigSlice';
+
+export { default as pinReducer, setPin, verifyPin, resetPin, clearPinVerification } from './pinSlice';
